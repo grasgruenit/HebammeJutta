@@ -12,7 +12,7 @@ hidden: false
 
 Für Kurzentschlossene gibt es noch freie Plätze für Nachbetreuung mit errechnetem Geburtstermin im Dezember 2026, sowie im Jänner und Februar 2027.
 
-**Urlaub**: 23.12.26 - 6.1.27
+**Urlaub**: 23.12.26 - 6.1.27 und 5.5. - 9.5.27
 
 Hier sind die Termine für alle Kurse:
 
