@@ -10,7 +10,7 @@ hidden: false
 ---
 Last-minute availability for postnatal support with due dates in December 2026, in January and in February 2027
 
-* **Holidays**: 23.12.26 - 6.1.27
+* **Holidays**: 23.12.26 - 6.1.27 and 5.5. - 9.5.27
 
 Here you will also find upcoming dates for prenatal classes, aqua fit for pregnant women, pelvic floor training and baby massage courses.
 
