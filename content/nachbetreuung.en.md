@@ -16,5 +16,3 @@ During each home visit I will:
 * Support you with breastfeeding and baby care
 * Check your recovery: bleeding, milk supply, uterine involution, and overall wellbeing
 * Give you time and space for all your questions
-
-For environmental and time reasons, I offer home visits only in Dornbirn, Lustenau and  Hohenems – but visits at my practice are always possible for everyone.
